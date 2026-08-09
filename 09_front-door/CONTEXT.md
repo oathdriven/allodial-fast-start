@@ -17,7 +17,7 @@ content engine. Budget: day 8 onward.
 3. **Social planner (agency-gated, beta):** schedule and auto-publish to a connected
    page. **The social inbox shares 1 platform connection with the planner:** turn
    both gates on BEFORE connecting so the authorization asks for posting scopes too.
-   - ⚠️ Platform app review gates BOTH the inbox and posting. Until approved, only
+   - ⚠️ 2026-07: platform app review gates BOTH the inbox and posting. Until approved, only
      app admins and testers can connect.
 4. **Tracking:** pixel and tag manager are optional; every public form submission
    auto-captures UTM parameters, click IDs, referrer, and landing page regardless,

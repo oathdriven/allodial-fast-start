@@ -25,8 +25,10 @@ How 1 buyer becomes an agency. Budget: day 9 onward.
 
 ## Gotcha
 
-- ⚠️ Anything the UI cannot do yet is a 30-line admin script. Never click what you
-  can script: scripts repeat perfectly for client 2.
+- Doctrine, not an incident: anything the UI cannot do yet is a 30-line admin
+  script. Never click what you can script: scripts repeat perfectly for client 2.
+  The workspace practices this where it preaches it: the canonical-domain flip
+  ships as `01_identity/scripts/flip-canonical-domain.sh`.
 - ⚠️ 2026-08-06: form-sourced contacts originally had no delete path in the UI.
   The platform now ships an owner-only force-delete that cascades deals, form
   entries, chats, and calls. The operational lesson stands: purge test rows BEFORE

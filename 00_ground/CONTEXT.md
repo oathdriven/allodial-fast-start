@@ -29,7 +29,7 @@ Budget: day 1, about 2 hours.
    mints the agency plus a default sub-account. Every later signup needs an invite.
 8. **Deploy Firestore rules AND indexes together:**
    `firebase deploy --only firestore:rules,firestore:indexes`
-   - ⚠️ The number 1 silent trap in the whole build: rules and indexes deploy
+   - ⚠️ 2026-07, the number 1 silent trap in the whole build: rules and indexes deploy
      separately. Skip indexes and every compound query dies at runtime with
      FAILED_PRECONDITION. Booking availability is the classic victim. Deploy BOTH
      flags, then wait for indexes to finish building in the console.

@@ -20,10 +20,10 @@ Budget: day 2, about 3 hours.
 
 ## Gotchas
 
-- ⚠️ Booking availability is the compound-index poster child. If the page renders
+- ⚠️ 2026-07: booking availability is the compound-index poster child. If the page renders
   but availability errors, you skipped the index deploy in stage 00. Redeploy both
   flags and wait for the build.
-- ⚠️ Test every public booking, cancel, and reschedule link LOGGED OUT. A public
+- ⚠️ 2026-07: test every public booking, cancel, and reschedule link LOGGED OUT. A public
   endpoint silently redirecting to the login page is a whole class of invisible bug.
 - ⚠️ 2026-08-08, by design, know it before it confuses you: **a booking never
   overwrites operator-curated contact data.** The reconciler only fills name and

@@ -25,7 +25,8 @@ your list, behind a hard compliance gate. Budget: day 5, about 2 hours.
 
 ## Gotcha
 
-- ⚠️ No new keys: outbound reuses the voice, queue, and number setup. But buyers in
+- By design, not an incident: no new keys. Outbound reuses the voice, queue, and
+  number setup. But buyers in
   regulated markets must confirm their own calling-consent obligations before
   flipping it on. Ship it OFF until they do.
 

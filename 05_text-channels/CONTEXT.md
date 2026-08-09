@@ -26,7 +26,7 @@ Budget: day 4 to 5.
 2. Wire the inbound webhook, or STOP opt-outs never reach the app and automations
    keep texting opted-out people.
 
-- ⚠️ US carrier registration (A2P 10DLC) blocks delivery until vetting clears; a
+- ⚠️ 2026-06: US carrier registration (A2P 10DLC) blocks delivery until vetting clears; a
   trial send fails with an unregistered-number error. **Pending registration is not
   a blocked launch:** lead with voice, web chat, and email, and wire SMS when the
   brand clears. Our own registration has since cleared, so the timeline is real.

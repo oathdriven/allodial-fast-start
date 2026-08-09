@@ -18,7 +18,8 @@ Budget: day 6, about 2 hours.
 
 ## Gotchas
 
-- ⚠️ Quote events dispatch into the automation engine, but the only shipped recipe
+- Known limit of v1, not an incident: quote events dispatch into the automation
+  engine, but the only shipped recipe
   fires on form submit. Do not promise "text me when a quote is accepted" as a live
   automation in v1; the plumbing is in, the recipe is the missing piece.
 - ⚠️ Rotating the token secret invalidates every outstanding quote, booking link,

@@ -6,8 +6,10 @@ Budget: day 1 to 2, about 2 hours plus DNS wait.
 
 1. **Point your app domain at Vercel.**
    - ⚠️ 2026-06: the add-domain default can make www primary and redirect your apex
-     BACKWARDS. Flip it so the apex is canonical. Script the flip via the Vercel API;
-     it repeats perfectly for client 2.
+     BACKWARDS. Flip it so the apex is canonical. The flip ships as a real script in
+     this stage: `scripts/flip-canonical-domain.sh` (added 2026-08-08 after audit
+     round 2 caught this workspace preaching "script it" while shipping no script).
+     It repeats perfectly for client 2.
 2. **DNS records pointed at Vercel stay DNS-only** (grey cloud) at Cloudflare.
 3. **Verify a sending domain in Resend** (MX, SPF, DKIM, DMARC). This is the shared
    agency sender. Reply-To carries the operator's inbox so replies skip the app.
